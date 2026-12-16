@@ -1,0 +1,206 @@
+{
+  "13th-month-pay-processing": {
+    "scenario": "An employee transfers departments during the reporting period.",
+    "evidence": "Payroll export, effective transfer date, and any adjustment",
+    "check": "Confirm which payroll records belong to the period",
+    "owner": "Payroll lead"
+  },
+  "benefits-administration-support": {
+    "scenario": "An employee submits a revised enrollment form after the original was logged.",
+    "evidence": "Current signed version, requested effective date, and carrier acknowledgment",
+    "check": "Confirm which version the benefits system accepted",
+    "owner": "Benefits administrator"
+  },
+  "bir-withholding-tax-filing": {
+    "scenario": "A corrected payroll register arrives after the filing worksheet was prepared.",
+    "evidence": "Original worksheet, revised register, and affected period",
+    "check": "Reconcile the changed totals before approving a submission",
+    "owner": "Tax owner"
+  },
+  "candidate-screening-philippines": {
+    "scenario": "An application is missing the supporting document requested in the vacancy brief.",
+    "evidence": "Approved checklist, request date, and status of the supporting document",
+    "check": "Determine whether the application can proceed for review",
+    "owner": "Recruiter"
+  },
+  "candidate-sourcing-coordination": {
+    "scenario": "Two approved sources list conflicting job titles for the same contact.",
+    "evidence": "Source dates, profile references, and contact preference",
+    "check": "Choose the verified record before any outreach",
+    "owner": "Sourcing lead"
+  },
+  "candidate-vetting-and-interviews": {
+    "scenario": "A panel member submits an assessment for the wrong interview round.",
+    "evidence": "Interview stage, rubric version, and feedback timestamp",
+    "check": "Verify which interview the assessment belongs to",
+    "owner": "Hiring lead"
+  },
+  "contract-to-hire-staffing": {
+    "scenario": "The project’s proposed end date changes before a conversion discussion.",
+    "evidence": "Current agreement, proposed end date, and open approval",
+    "check": "Confirm the decision deadline and applicable process",
+    "owner": "Authorized staffing owner"
+  },
+  "employee-onboarding-offboarding-support-philippines": {
+    "scenario": "A worker transfers teams and needs different access on the same date.",
+    "evidence": "Effective transition time, old permissions, and requested replacements",
+    "check": "Confirm removal and provisioning as separate tasks",
+    "owner": "Access owner"
+  },
+  "employee-records-management": {
+    "scenario": "An employee submits a change that affects two approved record systems.",
+    "evidence": "Restricted request reference, field affected, and system owners",
+    "check": "Validate the correction before synchronizing the records",
+    "owner": "Records owner"
+  },
+  "employer-of-record-philippines": {
+    "scenario": "A client requests a start date before the employment documents are ready.",
+    "evidence": "Proposed start date, open records, and named signatories",
+    "check": "Confirm which steps remain before issuing an approved start date",
+    "owner": "Authorized employment owner"
+  },
+  "employment-contract-drafting-philippines": {
+    "scenario": "The compensation annex changes while the main draft is with a reviewer.",
+    "evidence": "Draft versions, updated annex, and authorization record",
+    "check": "Confirm that the signature copy uses consistent terms",
+    "owner": "Authorized contract reviewer"
+  },
+  "employment-document-administration": {
+    "scenario": "A signed employment form differs from the approved sending copy.",
+    "evidence": "Signed document reference, sending version, and affected field",
+    "check": "Decide which record requires correction before filing",
+    "owner": "Document owner"
+  },
+  "foreign-employee-recruitment": {
+    "scenario": "A start-date proposal relies on an eligibility question still under review.",
+    "evidence": "Proposed role, start date, and referral to the designated specialist",
+    "check": "Confirm the status before making a commitment to the candidate",
+    "owner": "Hiring owner"
+  },
+  "leave-tracking-support": {
+    "scenario": "An approved leave entry and the posted roster disagree.",
+    "evidence": "Leave reference, roster date, and effective hours",
+    "check": "Resolve the calendar discrepancy before payroll cutoff",
+    "owner": "Leave owner"
+  },
+  "mass-hiring-outsourcing": {
+    "scenario": "Two coordinators reserve interview slots for the same candidate.",
+    "evidence": "Candidate reference, active invitations, and confirmation status",
+    "check": "Keep one current appointment and release unused capacity",
+    "owner": "Hiring operations lead"
+  },
+  "monthly-personnel-management-philippines": {
+    "scenario": "A report includes a position change that takes effect after cutoff.",
+    "evidence": "Reporting period, effective date, and original roster",
+    "check": "Separate current changes from future changes in the monthly report",
+    "owner": "People operations owner"
+  },
+  "new-hire-onboarding": {
+    "scenario": "A new starter finishes orientation before an account is provisioned.",
+    "evidence": "Orientation status, access request, and first task due",
+    "check": "Identify what the starter can do while the request is pending",
+    "owner": "Onboarding lead"
+  },
+  "offboarding-administration": {
+    "scenario": "A worker returns equipment while one shared workspace remains open.",
+    "evidence": "Return receipt, authorized access list, and deactivation acknowledgment",
+    "check": "Confirm equipment return and access closure independently",
+    "owner": "Offboarding owner"
+  },
+  "outsourced-employee-background-re-verification-philippines": {
+    "scenario": "A previous verification has expired under the client’s schedule.",
+    "evidence": "Permitted verification scope, expiry date, and assigned reviewer",
+    "check": "Authorize any new check under the established process",
+    "owner": "HR owner"
+  },
+  "outsourced-employee-document-digitization-philippines": {
+    "scenario": "A scan contains two forms that belong in different restricted folders.",
+    "evidence": "Source batch ID, document type, and indexing exception",
+    "check": "Confirm both destinations before releasing the batch",
+    "owner": "Records reviewer"
+  },
+  "outsourced-employee-payroll-dispute-resolution-philippines": {
+    "scenario": "An employee says approved overtime is missing from a payslip.",
+    "evidence": "Restricted case ID, time approval, and payroll period",
+    "check": "Verify the evidence and decide whether a payroll correction is needed",
+    "owner": "Payroll owner"
+  },
+  "outsourced-hr-administrative-support-services-philippines": {
+    "scenario": "A manager asks for an update on a confidential records request.",
+    "evidence": "Request ID, next action, and authorized recipient list",
+    "check": "Confirm which status information can be shared",
+    "owner": "HR records lead"
+  },
+  "outsourced-timesheet-collection-and-validation-services": {
+    "scenario": "An overtime entry arrives after the supervisor’s timesheet approval.",
+    "evidence": "Submitted hours, approval timestamp, and pending amendment",
+    "check": "Confirm the amendment before the payroll file is refreshed",
+    "owner": "Timekeeping reviewer"
+  },
+  "payroll-compliance-philippines": {
+    "scenario": "A payroll checklist says complete while one submission acknowledgment is missing.",
+    "evidence": "Pay period, filing reference, and evidence status",
+    "check": "Verify the acknowledgment before closing the control",
+    "owner": "Payroll compliance owner"
+  },
+  "payroll-input-preparation": {
+    "scenario": "A pay change applies mid-period and two effective dates appear in source files.",
+    "evidence": "Approval reference, effective dates, and affected input row",
+    "check": "Confirm the source date before the payroll file is staged",
+    "owner": "Payroll reviewer"
+  },
+  "performance-review-coordination": {
+    "scenario": "A manager submits feedback after the review packet is distributed.",
+    "evidence": "Review cycle, feedback version, and restricted distribution list",
+    "check": "Decide how the new material enters calibration",
+    "owner": "Review owner"
+  },
+  "recruitment-process-outsourcing-philippines": {
+    "scenario": "A recruiter pauses a requisition while interviews are in progress.",
+    "evidence": "Requisition status, affected invitations, and approved update text",
+    "check": "Approve communications and decide which appointments remain active",
+    "owner": "Recruitment lead"
+  },
+  "remote-employee-background-checks": {
+    "scenario": "A requested verification returns an inconclusive result.",
+    "evidence": "Case reference, approved check scope, and provider outcome",
+    "check": "Determine the proper follow-up without inferring a result",
+    "owner": "Authorized screening owner"
+  },
+  "remote-employee-visa-processing": {
+    "scenario": "A document expires while the application file awaits review.",
+    "evidence": "Application ID, expiry date, and current document version",
+    "check": "Review the replacement requirement before submission",
+    "owner": "Authorized immigration specialist"
+  },
+  "remote-staff-leasing-philippines": {
+    "scenario": "A client requests a reporting-line change before the next assignment cycle.",
+    "evidence": "Current assignment, proposed start date, and affected responsibilities",
+    "check": "Approve the scope and the person responsible for day-to-day decisions",
+    "owner": "Staffing owner"
+  },
+  "schedule-administration": {
+    "scenario": "A proposed shift swap would change both teams’ coverage.",
+    "evidence": "Old and proposed shifts, backup coverage, and supervisor confirmation",
+    "check": "Check coverage before circulating the new roster",
+    "owner": "Scheduling lead"
+  },
+  "sss-philhealth-pag-ibig-remittance": {
+    "scenario": "An internal remittance worksheet and a received confirmation use different references.",
+    "evidence": "Applicable period, submitted reference, and received acknowledgment",
+    "check": "Reconcile the references before marking the item complete",
+    "owner": "Authorized payroll owner"
+  },
+  "training-coordination": {
+    "scenario": "A learner attends a session but the follow-up exercise remains open.",
+    "evidence": "Attendance date, completion criteria, and outstanding exercise",
+    "check": "Confirm completion using the program’s approved criteria",
+    "owner": "Training owner"
+  },
+  "workforce-reporting": {
+    "scenario": "A staffing report includes approved starters who have not joined yet.",
+    "evidence": "Cutoff, confirmed start dates, and pending records",
+    "check": "Distinguish active headcount from planned arrivals",
+    "owner": "Workforce planning lead"
+  }
+}

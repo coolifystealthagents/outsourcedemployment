@@ -11,6 +11,6 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
 export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;
   const brief = serviceBriefs[slug];
   if (brief && !brief.existing) {
-    return <><Header /><main id="main-content"><NewPublishedService service={brief} /></main><Footer /></>;
+    return <><Header /><main id="main-content"><NewPublishedService service={brief} slug={slug} /></main><Footer /></>;
   }
 const s=d.services.find(x=>x.slug===slug);if(!s)notFound();const schema={'@context':'https://schema.org','@graph':[{'@type':'Service',name:s.title,description:s.description,url:'https://outsourcedemployment.com/services/'+slug,provider:{'@type':'Organization',name:d.brand}},{'@type':'FAQPage',mainEntity:s.faqs.map(f=>({'@type':'Question',name:f.question,acceptedAnswer:{'@type':'Answer',text:f.answer}}))}]};return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/><Header/><main id="main-content"><ServiceDetail content={s} heroPhoto={brief}/><MappedServiceBrief slug={slug} /></main><Footer/></>}
