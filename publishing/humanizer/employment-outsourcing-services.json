@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/employment-outsourcing-services.before.md",
+  "before_sha256": "43607ff1985a5aaaebf51e8da97fe8418b71fbc31658a680b480daffa7dc0e8e",
+  "audit_path": "publishing/humanizer/employment-outsourcing-services.audit.md",
+  "final_sha256": "fa689d46d89289d8e190b5a51f0398f0e64ba7c2fa07056b58466bcc4c4100af",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Employment Outsourcing Services",
+    "Definition of Employment Outsourcing",
+    "Key Services Offered",
+    "Benefits for Businesses",
+    "Popular Employment Outsourcing Providers",
+    "Case Study: HR Outsourcing in Dallas",
+    "Frequently Asked Questions",
+    "Next Steps"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

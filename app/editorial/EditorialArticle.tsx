@@ -1,5 +1,6 @@
-import type { ReactNode } from 'react';
+import { Fragment, type ReactNode } from 'react';
 import { Footer, Header, JsonLd } from '../components';
+import { EditorialProse } from './EditorialProse';
 import { EditorialToc, type TocEntry } from './EditorialToc';
 import { buildEditorialSections, editorialHeroFallback, estimateReadMinutes, sanitizeVisibleProse, type EditorialKind } from './editorial-utils';
 import styles from './editorial.module.css';
@@ -36,6 +37,18 @@ function sourcePublisher(url: string) {
   try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return 'Source publisher'; }
 }
 
+function ArticleBanner({ eyebrow, heading, label, href }: { eyebrow: string; heading: string; label: string; href: string }) {
+  return <aside className={styles.articleBanner} data-article-banner data-owner-banner aria-label={eyebrow}>
+    <div className={`${styles.bannerPanel} article-banner-panel`}>
+      <div className={styles.bannerCopy}>
+        <p className={styles.bannerEyebrow}>{eyebrow}</p>
+        <p className={styles.bannerHeading}>{heading}</p>
+      </div>
+      <a className={`${styles.bannerButton} article-banner-cta`} data-banner-cta href={href}>{label}</a>
+    </div>
+  </aside>;
+}
+
 export function EditorialArticle(props: EditorialArticleProps) {
   const {
     kind, slug, title, excerpt, body, image, publishedDate, modifiedDate, minutes,
@@ -49,13 +62,10 @@ export function EditorialArticle(props: EditorialArticleProps) {
     { id: section.id, label: section.title, level: 2 as const },
     ...(section.subheading ? [{ id: section.subheading.id, label: section.subheading.title, level: 3 as const }] : []),
   ]);
-  if (sources.length) toc.push({ id: 'article-sources', label: 'Sources', level: 2 });
-  const takeaways = sections.slice(0, 3).map((section) => {
-    const sentence = section.paragraphs[0]?.match(/^.*?[.!?](?:\s|$)/)?.[0] ?? section.paragraphs[0] ?? section.title;
-    return sentence.length > 190 ? `${sentence.slice(0, 187).trim()}...` : sentence;
-  });
   const hero = image || editorialHeroFallback(kind, slug);
   const typeLabel = kind === 'blog' ? 'Practical guide' : 'Research note';
+  const serviceHref = services[0]?.href || '/services/employment-document-administration';
+  const middleBannerIndex = Math.floor(sections.length / 2);
   const schema = {
     '@context': 'https://schema.org',
     '@type': kind === 'blog' ? 'BlogPosting' : 'ScholarlyArticle',
@@ -75,7 +85,7 @@ export function EditorialArticle(props: EditorialArticleProps) {
     <main className={styles.page} id="main-content">
       <JsonLd data={schema} />
       <article>
-        <header className={styles.hero}>
+        <header className={`${styles.hero} owner-split-hero article-hero`}>
           <div className={styles.heroInner}>
             <nav className={styles.breadcrumb} aria-label="Breadcrumb">
               <a href="/">Home</a><span aria-hidden="true">/</span><a href={`/${kind}`}>{kind === 'blog' ? 'Blog' : 'Research'}</a>
@@ -95,27 +105,43 @@ export function EditorialArticle(props: EditorialArticleProps) {
         </header>
 
         <div className={styles.layout}>
-          <div className={styles.content}>
+          <div className={`${styles.content} article-body`} data-article-body>
             <EditorialToc entries={toc} mobile />
-            <aside className={styles.takeaways} aria-labelledby="key-points-title">
-              <h2 id="key-points-title">Key points</h2>
-              <ul>{takeaways.map((item, index) => <li key={`${index}-${item.slice(0, 20)}`}>{sanitizeVisibleProse(item)}</li>)}</ul>
-            </aside>
+            <ArticleBanner
+              eyebrow="Employment document administration"
+              heading="Need help keeping staff files in order?"
+              label="Employment document administration"
+              href={serviceHref}
+            />
 
-            {sections.map((section) => <section className={styles.articleSection} key={section.id}>
-              <h2 id={section.id}>{section.title}</h2>
-              {section.paragraphs.map((paragraph, index) => <div key={`${section.id}-${index}`}>
-                {section.subheading?.at === index && <h3 id={section.subheading.id}>{section.subheading.title}</h3>}
-                <p>{sanitizeVisibleProse(paragraph)}</p>
-              </div>)}
-            </section>)}
+            {sections.map((section, index) => <Fragment key={section.id}>
+              {index === middleBannerIndex && <ArticleBanner
+                eyebrow="A clear handoff"
+                heading="Ready to hand off part of the paperwork?"
+                label="Employment document administration"
+                href={serviceHref}
+              />}
+              <section className={styles.articleSection}>
+                <h2 id={section.id}>{section.title}</h2>
+                {section.paragraphs.map((paragraph, paragraphIndex) => <Fragment key={`${section.id}-${paragraphIndex}`}>
+                  {section.subheading?.at === paragraphIndex && <h3 id={section.subheading.id}>{section.subheading.title}</h3>}
+                  <p><EditorialProse text={paragraph} /></p>
+                </Fragment>)}
+              </section>
+            </Fragment>)}
 
-            {sources.length > 0 && <section id="article-sources" className={styles.sources} aria-labelledby="sources-heading">
-              <h2 id="sources-heading">Sources</h2>
-              <p>References supplied with this {kind === 'blog' ? 'guide' : 'research note'}.</p>
-              <div className={styles.tableScroll} tabIndex={0} role="region" aria-label="Source table, scroll horizontally on small screens">
+            <ArticleBanner
+              eyebrow="Next step"
+              heading="Talk through your first task"
+              label="Contact Us"
+              href="/contact-us"
+            />
+
+            {sources.length > 0 && <section id="references" className={styles.sources} aria-labelledby="references-heading">
+              <h2 id="references-heading">References</h2>
+              <div className={styles.tableScroll} tabIndex={0} role="region" aria-label="Reference table, scroll horizontally on small screens">
                 <table>
-                  <caption>Article source directory</caption>
+                  <caption>Sources used in this article</caption>
                   <thead><tr><th scope="col">Source</th><th scope="col">Publisher</th><th scope="col">Context</th></tr></thead>
                   <tbody>{sources.map((source) => <tr key={source.url}>
                     <th scope="row"><a href={source.url} target="_blank" rel="noreferrer">{sanitizeVisibleProse(source.name)}</a></th>
@@ -126,28 +152,31 @@ export function EditorialArticle(props: EditorialArticleProps) {
               </div>
             </section>}
 
-            <aside className={styles.disclaimer}>This article provides general operational information. Qualified owners should review legal, employment, payroll, privacy, and security decisions for the specific situation.</aside>
             {handoff && <aside className={styles.handoff}><h2>Continue with a practical service plan</h2>{handoff}</aside>}
           </div>
 
-          <aside className={styles.sidebar} aria-label="Article resources">
-            <div className={styles.sidebarInner}>
+          <aside className={`${styles.sidebar} owner-article-rail owner-full-height-sidebar article-sidebar`} aria-label="Article resources">
+            <div className={styles.tocCard}>
               <EditorialToc entries={toc} />
-              <section className={styles.sideModule}>
-                <h2>Article details</h2>
-                <dl><div><dt>Format</dt><dd>{typeLabel}</dd></div><div><dt>Reading time</dt><dd>{readingMinutes} minutes</dd></div><div><dt>Library</dt><dd><a href={`/${kind}`}>{kind === 'blog' ? 'Blog guides' : 'Research notes'}</a></dd></div></dl>
-              </section>
-              <section className={styles.sideModule}>
-                <h2>Related services</h2>
-                <ul>{services.map((service) => <li key={service.href}><a href={service.href}>{sanitizeVisibleProse(service.label)}</a></li>)}</ul>
-              </section>
-              <section className={styles.sideModule}>
-                <h2>Related reading</h2>
-                <ul>{related.map((item) => <li key={item.slug}><a href={`/${kind}/${item.slug}`}>{sanitizeVisibleProse(item.title)}</a></li>)}</ul>
-              </section>
-              {sources.length > 0 && <section className={styles.sideModule}><h2>Source coverage</h2><p>{sources.length} linked {sources.length === 1 ? 'source' : 'sources'} accompany this article.</p><a href="#article-sources">Review the source table</a></section>}
-              <section className={styles.sideCta}><h2>Plan a supported role</h2><p>Bring the workflow, tools, schedule, and approval boundaries to a staffing conversation.</p><a href="/contact-us">Contact Us</a></section>
             </div>
+            <section className={styles.sideCta} aria-labelledby="sidebar-consultation-title">
+              <p className={styles.sideCtaEyebrow}>Plan a supported role</p>
+              <h2 id="sidebar-consultation-title">Bring us your first task</h2>
+              <p>Share the workflow, tools, schedule, and approval limits. We can map a small, clear handoff.</p>
+              <a className={`${styles.sidebarCta} owner-sidebar-cta`} href="/contact-us">Contact Us</a>
+            </section>
+            <section className={styles.sideModule}>
+              <h2>Article details</h2>
+              <dl><div><dt>Format</dt><dd>{typeLabel}</dd></div><div><dt>Reading time</dt><dd>{readingMinutes} minutes</dd></div><div><dt>Library</dt><dd><a href={`/${kind}`}>{kind === 'blog' ? 'Blog guides' : 'Research notes'}</a></dd></div></dl>
+            </section>
+            <section className={styles.sideModule}>
+              <h2>Related services</h2>
+              <ul>{services.map((service) => <li key={service.href}><a href={service.href}>{sanitizeVisibleProse(service.label)}</a></li>)}</ul>
+            </section>
+            <section className={styles.sideModule}>
+              <h2>Related reading</h2>
+              <ul>{related.map((item) => <li key={item.slug}><a href={`/${kind}/${item.slug}`}>{sanitizeVisibleProse(item.title)}</a></li>)}</ul>
+            </section>
           </aside>
         </div>
       </article>
