@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/employment-outsourcing-services.before.md",
   "before_sha256": "43607ff1985a5aaaebf51e8da97fe8418b71fbc31658a680b480daffa7dc0e8e",
   "audit_path": "publishing/humanizer/employment-outsourcing-services.audit.md",
-  "final_sha256": "fa689d46d89289d8e190b5a51f0398f0e64ba7c2fa07056b58466bcc4c4100af",
+  "final_sha256": "70a32b50f81eae0fc6d7d5726f50956322bb11b61e65b75f1bc2e5e4ee47f83e",
   "passes": [
     "humanize",
     "audit",

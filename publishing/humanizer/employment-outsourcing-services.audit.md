@@ -21,3 +21,9 @@ Skill commit: a32f24407364c74c812b43c15926d638bee1e072
 - Fixed remaining over-25-word sentence units (including FAQ question plus first answer sentence) and reduced average sentence length to 11.85 words with estimated grade 2.97.
 - Split remaining four-sentence paragraphs into two-sentence paragraphs; verified no body paragraph exceeds three sentences in the source.
 - Re-read the final Markdown for natural plain-language voice. Facts, numbers, links, headings, and metadata were preserved.
+
+## 2026-12-31 rollover check (publishing window refresh)
+- Re-read the full saved article from title through Next Steps. Article prose, headings, links, CTA destinations and factual claims are unchanged from the reviewed 2026-12-30 draft.
+- Only frontmatter publication date changed to 2026-12-31 for the new publishing window; all reviewed sections remain in the same order and are listed in reviewed_sections.
+- Before file remains the actual pre-Humanizer draft; final hash updated to 70a32b50f81eae0fc6d7d5726f50956322bb11b61e65b75f1bc2e5e4ee47f83e for the date-refreshed article.
+- Plain-language facts remain unchanged. No new claims or personal experience were added.

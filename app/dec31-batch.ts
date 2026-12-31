@@ -1,11 +1,11 @@
-export const december30BlogPosts = [
+export const december31BlogPosts = [
   {
     "slug": "employment-outsourcing-services",
     "title": "Employment Outsourcing Services",
     "excerpt": "Explore the concept of employment outsourcing services, highlighting key offerings and benefits for companies seeking efficient HR solutions.",
-    "publishedDate": "2026-12-30",
-    "publishedAt": "2026-12-30",
-    "modifiedDate": "2026-12-30",
+    "publishedDate": "2026-12-31",
+    "publishedAt": "2026-12-31",
+    "modifiedDate": "2026-12-31",
     "category": "Employment Operations",
     "minutes": 7,
     "image": "/thumbnails/december-30/outsourcedemployment-employment-outsourcing-services.png",
