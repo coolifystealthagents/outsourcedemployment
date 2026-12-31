@@ -1,0 +1,197 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/13th-month-pay-processing",
+        "title": "13th Month Pay Administration",
+        "image": "/service-catalog/13th-month-pay-processing.jpg"
+      },
+      {
+        "path": "/services/benefits-administration-support",
+        "title": "Benefits Administration Support",
+        "image": "/service-catalog/benefits-administration-support.jpg"
+      },
+      {
+        "path": "/services/employment-contract-drafting-philippines",
+        "title": "Employment Contract Drafting and Review",
+        "image": "/service-catalog/employment-contract-drafting-philippines.jpg"
+      },
+      {
+        "path": "/services/employee-onboarding-offboarding-support-philippines",
+        "title": "Joiner, Termination and Retirement Administration",
+        "image": "/service-catalog/employee-onboarding-offboarding-support-philippines.jpg"
+      },
+      {
+        "path": "/services/monthly-personnel-management-philippines",
+        "title": "Monthly Personnel Management Services",
+        "image": "/service-catalog/monthly-personnel-management-philippines.jpg"
+      },
+      {
+        "path": "/services/offboarding-administration",
+        "title": "Offboarding Administration",
+        "image": "/refresh-20261112/service2.webp"
+      },
+      {
+        "path": "/services/outsourced-hr-administrative-support-services-philippines",
+        "title": "Outsourced HR and Employment Administration Support in the Philippines",
+        "image": "/service-catalog/outsourced-hr-administrative-support-services-philippines.jpg"
+      },
+      {
+        "path": "/services/performance-review-coordination",
+        "title": "Performance Review Coordination",
+        "image": "/service-directory-photos/performance-review-coordination.webp"
+      },
+      {
+        "path": "/services/sss-philhealth-pag-ibig-remittance",
+        "title": "Statutory Contribution Remittance Services",
+        "image": "/service-catalog/sss-philhealth-pag-ibig-remittance.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/bir-withholding-tax-filing",
+        "title": "BIR Withholding Tax Filing and Remittance",
+        "image": "/service-catalog/bir-withholding-tax-filing.jpg"
+      },
+      {
+        "path": "/services/outsourced-timesheet-collection-and-validation-services",
+        "title": "Outsourced Timesheet Collection and Validation Services in the Philippines",
+        "image": "/service-catalog/outsourced-timesheet-collection-and-validation-services.jpg"
+      },
+      {
+        "path": "/services/payroll-compliance-philippines",
+        "title": "Payroll Compliance and Regulatory Support",
+        "image": "/service-catalog/payroll-compliance-philippines.jpg"
+      },
+      {
+        "path": "/services/payroll-input-preparation",
+        "title": "Payroll Input Preparation",
+        "image": "/refresh-20261112/service6.webp"
+      },
+      {
+        "path": "/services/outsourced-employee-payroll-dispute-resolution-philippines",
+        "title": "Payroll Query and Discrepancy Handling Support for Outsourced Employees in the Philippines",
+        "image": "/service-catalog/outsourced-employee-payroll-dispute-resolution-philippines.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/remote-employee-background-checks",
+        "title": "Background Verification Coordination for Remote Hires in the Philippines",
+        "image": "/service-catalog/remote-employee-background-checks.jpg"
+      },
+      {
+        "path": "/services/outsourced-employee-background-re-verification-philippines",
+        "title": "Employee Credential Re-Verification Support in the Philippines",
+        "image": "/service-catalog/outsourced-employee-background-re-verification-philippines.jpg"
+      },
+      {
+        "path": "/services/employee-records-management",
+        "title": "Employee Records Management",
+        "image": "/service-catalog/employee-records-management.jpg"
+      },
+      {
+        "path": "/services/employer-of-record-philippines",
+        "title": "Employer of Record (EOR) and PEO Services in the Philippines",
+        "image": "/service-catalog/employer-of-record-philippines.jpg"
+      },
+      {
+        "path": "/services/employment-document-administration",
+        "title": "Employment Document Administration",
+        "image": "/service-catalog/employment-document-administration.jpg"
+      },
+      {
+        "path": "/services/leave-tracking-support",
+        "title": "Leave Tracking Support",
+        "image": "/refresh-20261112/service5.webp"
+      },
+      {
+        "path": "/services/outsourced-employee-document-digitization-philippines",
+        "title": "Outsourced Document Administrators in the Philippines for Employment Records",
+        "image": "/service-catalog/outsourced-employee-document-digitization-philippines.jpg"
+      },
+      {
+        "path": "/services/candidate-screening-philippines",
+        "title": "Pre-Employment Candidate Verification and Screening Coordination in the Philippines",
+        "image": "/service-catalog/candidate-screening-philippines.jpg"
+      },
+      {
+        "path": "/services/remote-employee-visa-processing",
+        "title": "Remote Employee Visa Application Preparation and Approval Tracking Support",
+        "image": "/service-catalog/remote-employee-visa-processing.jpg"
+      },
+      {
+        "path": "/services/workforce-reporting",
+        "title": "Workforce Reporting",
+        "image": "/service-catalog/workforce-reporting.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/candidate-sourcing-coordination",
+        "title": "Candidate Sourcing Coordination",
+        "image": "/refresh-20261112/service0.webp"
+      },
+      {
+        "path": "/services/candidate-vetting-and-interviews",
+        "title": "Candidate Vetting and Preliminary Reference Checks",
+        "image": "/service-catalog/candidate-vetting-and-interviews.jpg"
+      },
+      {
+        "path": "/services/contract-to-hire-staffing",
+        "title": "Direct Hire and Contract-to-Hire Staffing",
+        "image": "/service-catalog/contract-to-hire-staffing.jpg"
+      },
+      {
+        "path": "/services/foreign-employee-recruitment",
+        "title": "Foreign Employees Recruitment Services",
+        "image": "/service-catalog/foreign-employee-recruitment.jpg"
+      },
+      {
+        "path": "/services/mass-hiring-outsourcing",
+        "title": "High-Volume and Mass Hiring Support",
+        "image": "/service-catalog/mass-hiring-outsourcing.jpg"
+      },
+      {
+        "path": "/services/new-hire-onboarding",
+        "title": "New Hire Onboarding",
+        "image": "/service-catalog/new-hire-onboarding.jpg"
+      },
+      {
+        "path": "/services/recruitment-process-outsourcing-philippines",
+        "title": "Recruitment Process Outsourcing (RPO) Services in the Philippines",
+        "image": "/service-catalog/recruitment-process-outsourcing-philippines.jpg"
+      },
+      {
+        "path": "/services/remote-staff-leasing-philippines",
+        "title": "Remote Staff Leasing and Direct Engagement",
+        "image": "/service-catalog/remote-staff-leasing-philippines.jpg"
+      },
+      {
+        "path": "/services/training-coordination",
+        "title": "Training Coordination",
+        "image": "/refresh-20261112/service1.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/schedule-administration",
+        "title": "Schedule Administration",
+        "image": "/service-catalog/schedule-administration.jpg"
+      }
+    ]
+  }
+]

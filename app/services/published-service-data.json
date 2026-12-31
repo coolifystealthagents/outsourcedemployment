@@ -1,0 +1,1046 @@
+{
+  "employment-document-administration": {
+    "existing": true,
+    "title": "Outsourced Employment Document Administration and HR Back-Office Support",
+    "group": "records",
+    "deliverable": "A document register, required-field checklist and reviewer queue with the source and version attached.",
+    "example": "An employee name differs between a contract and the payroll intake record. Keep both versions linked and send the discrepancy to the HR owner before the next payroll file is prepared.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the authoritative record, access rules and a named reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A document register, required-field checklist and reviewer queue with the source and version attached.",
+    "workflow": [
+      {
+        "title": "Employment Document Administration and Verification Checklists",
+        "description": "Start with the authoritative record, access rules and a named reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Employee Records Management and Data Entry",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Payroll Input Preparation and Document Collation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A document register, required-field checklist and reviewer queue with the source and version attached."
+      }
+    ],
+    "start": "Bring the authoritative record, access rules and a named reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A document register, required-field checklist and reviewer queue with the source and version attached."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authoritative record, access rules and a named reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/employment-document-administration.jpg",
+    "alt": "Checking a discrepancy against a second source during Document Formatting"
+  },
+  "new-hire-onboarding": {
+    "existing": true,
+    "title": "New Hire Onboarding Services in the Philippines",
+    "group": "onboarding",
+    "deliverable": "A 30-day onboarding tracker with due dates, responsible people and restricted links to required records.",
+    "example": "A new starter’s first orientation time conflicts with the manager’s shift. Mark the schedule provisional, offer approved windows, and update the tracker once the manager confirms.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the effective date, approved checklist and responsible HR owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A 30-day onboarding tracker with due dates, responsible people and restricted links to required records.",
+    "workflow": [
+      {
+        "title": "Pre-Boarding Document Collection and Orientation Scheduling",
+        "description": "Start with the effective date, approved checklist and responsible HR owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Day 1 to Day 30 Onboarding Task Tracker with Owner and Due Dates",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Handover Reporting and Open-Item Escalation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A 30-day onboarding tracker with due dates, responsible people and restricted links to required records."
+      },
+      {
+        "title": "Additional handoff detail",
+        "description": "A checklist control log covering pre-boarding paperwork, task due dates and the employee-file handoff. A required document arrives after orientation. Update the checklist with a dated receipt and give HR the open file item without blocking unrelated tasks."
+      }
+    ],
+    "start": "Bring the effective date, approved checklist and responsible HR owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A 30-day onboarding tracker with due dates, responsible people and restricted links to required records."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the effective date, approved checklist and responsible HR owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/new-hire-onboarding.jpg",
+    "alt": "Preparing the next day’s materials during Virtual Assistant Scheduling and Coordination for Onboarding"
+  },
+  "employee-records-management": {
+    "existing": true,
+    "title": "Employee Records Management Support for Philippine-Based Teams",
+    "group": "records",
+    "deliverable": "An indexed staff record with source dates, missing items and an auditable change log.",
+    "example": "A new offer letter arrives with the employee’s preferred name only. Leave the existing legal-name record intact and request verification through the HR queue.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the authoritative record, access rules and a named reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An indexed staff record with source dates, missing items and an auditable change log.",
+    "workflow": [
+      {
+        "title": "Scope of records handled (personnel files, contracts, employment documents)",
+        "description": "Start with the authoritative record, access rules and a named reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Organization, indexing and update workflow",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Access controls and confidentiality handling",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An indexed staff record with source dates, missing items and an auditable change log."
+      },
+      {
+        "title": "Additional handoff detail",
+        "description": "A staffing scope for recurring employee-record updates with a permissions matrix and an audit checklist. A part-time records assistant receives a batch with duplicate attachment names. Log the file IDs and flag which version requires the personnel owner’s confirmation."
+      }
+    ],
+    "start": "Bring the authoritative record, access rules and a named reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An indexed staff record with source dates, missing items and an auditable change log."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authoritative record, access rules and a named reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/employee-records-management.jpg",
+    "alt": "Following up on one missing piece during Leave Tracking Support"
+  },
+  "schedule-administration": {
+    "existing": true,
+    "title": "Outsourced Scheduling Coordinator Support in the Philippines",
+    "group": "onboarding",
+    "deliverable": "A published shift schedule, pending changes and a coverage exception handoff.",
+    "example": "A worker requests a swap after the schedule is posted. Record both affected shifts and the proposed substitute, then wait for the coverage owner before notifying the team.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the effective date, approved checklist and responsible HR owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A published shift schedule, pending changes and a coverage exception handoff.",
+    "workflow": [
+      {
+        "title": "Weekly Shift Schedule Preparation and Publishing",
+        "description": "Start with the effective date, approved checklist and responsible HR owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Change Request Intake and Logging",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Coverage Confirmation and Schedule Handoff to Managers",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A published shift schedule, pending changes and a coverage exception handoff."
+      }
+    ],
+    "start": "Bring the effective date, approved checklist and responsible HR owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A published shift schedule, pending changes and a coverage exception handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the effective date, approved checklist and responsible HR owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/schedule-administration.jpg",
+    "alt": "One person reviewing a routine correction during Virtual Assistant Scheduling and Coordination for Onboarding"
+  },
+  "outsourced-timesheet-collection-and-validation-services": {
+    "existing": false,
+    "title": "Outsourced Timesheet Collection and Validation Services in the Philippines",
+    "group": "paycycle",
+    "deliverable": "A submission tracker, matched time entries and a pre-cutoff exception file.",
+    "example": "Two time submissions cover the same shift after a transfer. Keep the source IDs, identify the overlap for the supervisor and stage only approved time.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the approved pay period, restricted source exports and processing cutoff. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A submission tracker, matched time entries and a pre-cutoff exception file.",
+    "workflow": [
+      {
+        "title": "Handwritten and printed timesheet intake and data capture",
+        "description": "Start with the approved pay period, restricted source exports and processing cutoff. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Hours validation against schedules and approved leave",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Exception flagging and payroll input preparation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A submission tracker, matched time entries and a pre-cutoff exception file."
+      }
+    ],
+    "start": "Bring the approved pay period, restricted source exports and processing cutoff. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A submission tracker, matched time entries and a pre-cutoff exception file."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the approved pay period, restricted source exports and processing cutoff. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-timesheet-collection-and-validation-services.jpg",
+    "alt": "A detail of the actual tools in use during Logistics Support"
+  },
+  "benefits-administration-support": {
+    "existing": true,
+    "title": "Philippines HR Administrative Outsourcing for Startups and Small Businesses",
+    "group": "onboarding",
+    "deliverable": "A benefits checklist, file receipt log and an exception list for the benefits or HR owner.",
+    "example": "A starter submits an enrollment form with the dependent section incomplete. Record the missing field and its deadline without deciding eligibility or sending it to the provider.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the effective date, approved checklist and responsible HR owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A benefits checklist, file receipt log and an exception list for the benefits or HR owner.",
+    "workflow": [
+      {
+        "title": "New hire onboarding and employment document administration",
+        "description": "Start with the effective date, approved checklist and responsible HR owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Employee records management and data entry",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Payroll input preparation and leave tracking support",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A benefits checklist, file receipt log and an exception list for the benefits or HR owner."
+      }
+    ],
+    "start": "Bring the effective date, approved checklist and responsible HR owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A benefits checklist, file receipt log and an exception list for the benefits or HR owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the effective date, approved checklist and responsible HR owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/benefits-administration-support.jpg",
+    "alt": "An informal walk-through in the working space during Benefits Administration Support"
+  },
+  "workforce-reporting": {
+    "existing": true,
+    "title": "Payroll Input Preparation and Workforce Reporting Support in the Philippines",
+    "group": "paycycle",
+    "deliverable": "A cutoff-ready workforce report tying hours, absences and schedule changes back to source records.",
+    "example": "A manager’s approval arrives after the attendance export. List the late approval separately so payroll can decide which pay period should carry the adjustment.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the approved pay period, restricted source exports and processing cutoff. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A cutoff-ready workforce report tying hours, absences and schedule changes back to source records.",
+    "workflow": [
+      {
+        "title": "Payroll input data collection and validation",
+        "description": "Start with the approved pay period, restricted source exports and processing cutoff. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Timekeeping, schedule, and leave data consolidation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Recurring workforce and headcount report preparation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A cutoff-ready workforce report tying hours, absences and schedule changes back to source records."
+      }
+    ],
+    "start": "Bring the approved pay period, restricted source exports and processing cutoff. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A cutoff-ready workforce report tying hours, absences and schedule changes back to source records."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the approved pay period, restricted source exports and processing cutoff. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/workforce-reporting.jpg",
+    "alt": "Preparing the next day’s materials during Payroll Input Preparation"
+  },
+  "sss-philhealth-pag-ibig-remittance": {
+    "existing": false,
+    "title": "Statutory Contribution Remittance Services",
+    "group": "paycycle",
+    "deliverable": "A contribution reconciliation and remittance preparation file for the authorized Philippine payroll owner.",
+    "example": "A provider acknowledgment shows fewer records than the approved batch. Match employer and period references, then isolate the difference before anyone resubmits.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the approved pay period, restricted source exports and processing cutoff. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A contribution reconciliation and remittance preparation file for the authorized Philippine payroll owner.",
+    "workflow": [
+      {
+        "title": "SSS contribution computation",
+        "description": "Start with the approved pay period, restricted source exports and processing cutoff. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "PhilHealth and Pag-IBIG remittance",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Employer and employee share deductions",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A contribution reconciliation and remittance preparation file for the authorized Philippine payroll owner."
+      }
+    ],
+    "start": "Bring the approved pay period, restricted source exports and processing cutoff. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A contribution reconciliation and remittance preparation file for the authorized Philippine payroll owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the approved pay period, restricted source exports and processing cutoff. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/sss-philhealth-pag-ibig-remittance.jpg",
+    "alt": "A practical bottleneck being resolved during Meeting Preparation"
+  },
+  "13th-month-pay-processing": {
+    "existing": false,
+    "title": "13th Month Pay Administration",
+    "group": "paycycle",
+    "deliverable": "A 13th-month pay input worksheet with sourced employment dates and unresolved items for payroll review.",
+    "example": "An employee transfers midyear between units. Join the source histories and ask payroll to confirm the correct treatment before the worksheet is finalized.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the approved pay period, restricted source exports and processing cutoff. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A 13th-month pay input worksheet with sourced employment dates and unresolved items for payroll review.",
+    "workflow": [
+      {
+        "title": "13th month pay calculation",
+        "description": "Start with the approved pay period, restricted source exports and processing cutoff. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Year-end payroll processing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Tax treatment of mandatory bonuses",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A 13th-month pay input worksheet with sourced employment dates and unresolved items for payroll review."
+      }
+    ],
+    "start": "Bring the approved pay period, restricted source exports and processing cutoff. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A 13th-month pay input worksheet with sourced employment dates and unresolved items for payroll review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the approved pay period, restricted source exports and processing cutoff. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/13th-month-pay-processing.jpg",
+    "alt": "A check before sending something out during Performance Review Coordination"
+  },
+  "bir-withholding-tax-filing": {
+    "existing": false,
+    "title": "BIR Withholding Tax Filing and Remittance",
+    "group": "paycycle",
+    "deliverable": "A withholding support pack with register totals, source records and submission status for the designated filer.",
+    "example": "A corrected payroll run lands after the preparation export. Include both run references and flag the revision for the filer before any form is submitted.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the approved pay period, restricted source exports and processing cutoff. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A withholding support pack with register totals, source records and submission status for the designated filer.",
+    "workflow": [
+      {
+        "title": "Monthly 1601-C filing process",
+        "description": "Start with the approved pay period, restricted source exports and processing cutoff. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Remittance deadlines",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "eFPS staggered schedule handling",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A withholding support pack with register totals, source records and submission status for the designated filer."
+      }
+    ],
+    "start": "Bring the approved pay period, restricted source exports and processing cutoff. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A withholding support pack with register totals, source records and submission status for the designated filer."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the approved pay period, restricted source exports and processing cutoff. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/bir-withholding-tax-filing.jpg",
+    "alt": "Checking a discrepancy against a second source during Virtual Assistant Candidate Engagement Services"
+  },
+  "payroll-compliance-philippines": {
+    "existing": false,
+    "title": "Payroll Compliance and Regulatory Support",
+    "group": "paycycle",
+    "deliverable": "A compliance calendar, payroll control checklist and an evidence log that identifies the responsible reviewer.",
+    "example": "A provider changes its file deadline during a holiday week. Compare the updated instructions with the internal calendar and get the payroll owner to confirm the revised cutoff.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the approved pay period, restricted source exports and processing cutoff. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A compliance calendar, payroll control checklist and an evidence log that identifies the responsible reviewer.",
+    "workflow": [
+      {
+        "title": "Statutory contributions and tax coverage",
+        "description": "Start with the approved pay period, restricted source exports and processing cutoff. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Regulatory change monitoring",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Error and penalty handling process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A compliance calendar, payroll control checklist and an evidence log that identifies the responsible reviewer."
+      }
+    ],
+    "start": "Bring the approved pay period, restricted source exports and processing cutoff. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A compliance calendar, payroll control checklist and an evidence log that identifies the responsible reviewer."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the approved pay period, restricted source exports and processing cutoff. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-compliance-philippines.jpg",
+    "alt": "An anonymous workstation between appointments during KPI Reporting Support"
+  },
+  "recruitment-process-outsourcing-philippines": {
+    "existing": false,
+    "title": "Recruitment Process Outsourcing (RPO) Services in the Philippines",
+    "group": "hiring",
+    "deliverable": "A requisition worklist, structured screening record and interview handoff aligned to the employer’s criteria.",
+    "example": "Two hiring managers request nearly identical openings. Confirm whether the positions share a requisition before sending guidance to candidates.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with an approved role brief, evaluation criteria and the requisition owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A requisition worklist, structured screening record and interview handoff aligned to the employer’s criteria.",
+    "workflow": [
+      {
+        "title": "RPO Scope and Engagement Model",
+        "description": "Start with an approved role brief, evaluation criteria and the requisition owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Dedicated Recruitment Consultants",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Minimum Engagement and Flexible Terms",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A requisition worklist, structured screening record and interview handoff aligned to the employer’s criteria."
+      }
+    ],
+    "start": "Bring an approved role brief, evaluation criteria and the requisition owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A requisition worklist, structured screening record and interview handoff aligned to the employer’s criteria."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved role brief, evaluation criteria and the requisition owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/recruitment-process-outsourcing-philippines.jpg",
+    "alt": "A detail of the actual tools in use during Virtual Assistant Candidate Screening"
+  },
+  "mass-hiring-outsourcing": {
+    "existing": false,
+    "title": "High-Volume and Mass Hiring Support",
+    "group": "hiring",
+    "deliverable": "A hiring-wave tracker with interview capacity, roster exceptions and candidate handoff status.",
+    "example": "An interviewer becomes unavailable just before a group session. Reassign approved time slots, preserve candidate status and route disruptions to the hiring lead.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with an approved role brief, evaluation criteria and the requisition owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A hiring-wave tracker with interview capacity, roster exceptions and candidate handoff status.",
+    "workflow": [
+      {
+        "title": "Mass Hiring Capacity",
+        "description": "Start with an approved role brief, evaluation criteria and the requisition owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Candidate Filtering at Scale",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Turnaround Time and Rates",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A hiring-wave tracker with interview capacity, roster exceptions and candidate handoff status."
+      }
+    ],
+    "start": "Bring an approved role brief, evaluation criteria and the requisition owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A hiring-wave tracker with interview capacity, roster exceptions and candidate handoff status."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved role brief, evaluation criteria and the requisition owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/mass-hiring-outsourcing.jpg",
+    "alt": "Preparing an item for handoff during Vendor and Supplier Coordination"
+  },
+  "employer-of-record-philippines": {
+    "existing": false,
+    "title": "Employer of Record (EOR) and PEO Services in the Philippines",
+    "group": "onboarding",
+    "deliverable": "An employer-of-record scoping checklist covering employment administration, role supervision and who owns each approval.",
+    "example": "A buyer needs a start date before the employing entity has reviewed the arrangement. Record the requested timeline and send the unresolved employment terms to the authorized parties.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the effective date, approved checklist and responsible HR owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An employer-of-record scoping checklist covering employment administration, role supervision and who owns each approval.",
+    "workflow": [
+      {
+        "title": "How EOR Works",
+        "description": "Start with the effective date, approved checklist and responsible HR owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Employee Hiring and Relocation Support",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Compliance and Contract Responsibilities",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An employer-of-record scoping checklist covering employment administration, role supervision and who owns each approval."
+      }
+    ],
+    "start": "Bring the effective date, approved checklist and responsible HR owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An employer-of-record scoping checklist covering employment administration, role supervision and who owns each approval."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the effective date, approved checklist and responsible HR owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/employer-of-record-philippines.jpg",
+    "alt": "An informal walk-through in the working space during Virtual Assistant Candidate Screening"
+  },
+  "employment-contract-drafting-philippines": {
+    "existing": false,
+    "title": "Employment Contract Drafting and Review",
+    "group": "records",
+    "deliverable": "A contract intake checklist, approved template version and change log for licensed counsel or the employer’s designated reviewer.",
+    "example": "A manager requests a bespoke probation clause. Record the requested change and send it to counsel for drafting or approval before anyone issues the contract.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the authoritative record, access rules and a named reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A contract intake checklist, approved template version and change log for licensed counsel or the employer’s designated reviewer.",
+    "workflow": [
+      {
+        "title": "Scope of contract drafting",
+        "description": "Start with the authoritative record, access rules and a named reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Philippine labor law compliance review",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Turnaround and revision process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A contract intake checklist, approved template version and change log for licensed counsel or the employer’s designated reviewer."
+      }
+    ],
+    "start": "Bring the authoritative record, access rules and a named reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A contract intake checklist, approved template version and change log for licensed counsel or the employer’s designated reviewer."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authoritative record, access rules and a named reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/employment-contract-drafting-philippines.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Customized Virtual Assistant Staffing Support"
+  },
+  "contract-to-hire-staffing": {
+    "existing": false,
+    "title": "Direct Hire and Contract-to-Hire Staffing",
+    "group": "hiring",
+    "deliverable": "A placement-options comparison with requisition terms, decision dates and checkpoints for a possible conversion.",
+    "example": "A manager asks to convert a contractor ahead of schedule. Assemble the engagement history and route terms and timing to HR and the contracting parties.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with an approved role brief, evaluation criteria and the requisition owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A placement-options comparison with requisition terms, decision dates and checkpoints for a possible conversion.",
+    "workflow": [
+      {
+        "title": "Direct Hire on Client Payroll",
+        "description": "Start with an approved role brief, evaluation criteria and the requisition owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Contract Placement",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Contract-to-Direct Conversion",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A placement-options comparison with requisition terms, decision dates and checkpoints for a possible conversion."
+      }
+    ],
+    "start": "Bring an approved role brief, evaluation criteria and the requisition owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A placement-options comparison with requisition terms, decision dates and checkpoints for a possible conversion."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved role brief, evaluation criteria and the requisition owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/contract-to-hire-staffing.jpg",
+    "alt": "Finishing the last open item before leaving during Training Coordination"
+  },
+  "remote-staff-leasing-philippines": {
+    "existing": false,
+    "title": "Remote Staff Leasing and Direct Engagement",
+    "group": "hiring",
+    "deliverable": "A staffing responsibility checklist, role setup items and a handoff to the authorized engagement owner.",
+    "example": "A buyer needs weekend coverage in a dedicated seat. Confirm the work pattern and who supervises the role before drafting the starting scope.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with an approved role brief, evaluation criteria and the requisition owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A staffing responsibility checklist, role setup items and a handoff to the authorized engagement owner.",
+    "workflow": [
+      {
+        "title": "Staff Leasing Model",
+        "description": "Start with an approved role brief, evaluation criteria and the requisition owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Direct Engagement Option",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Role Categories and Team Setup",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A staffing responsibility checklist, role setup items and a handoff to the authorized engagement owner."
+      }
+    ],
+    "start": "Bring an approved role brief, evaluation criteria and the requisition owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A staffing responsibility checklist, role setup items and a handoff to the authorized engagement owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved role brief, evaluation criteria and the requisition owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/remote-staff-leasing-philippines.jpg",
+    "alt": "Receiving the first work item of a shift during Virtual Assistant Support for Staffing Coordination"
+  },
+  "candidate-vetting-and-interviews": {
+    "existing": false,
+    "title": "Candidate Vetting and Preliminary Reference Checks",
+    "group": "hiring",
+    "deliverable": "A vetting checklist, credential source register and structured reference notes for the hiring owner.",
+    "example": "A candidate lists a credential with a newer expiration date than the issuer record. Attach both references and record it as unresolved for the hiring lead.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with an approved role brief, evaluation criteria and the requisition owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A vetting checklist, credential source register and structured reference notes for the hiring owner.",
+    "workflow": [
+      {
+        "title": "Success Criteria Definition",
+        "description": "Start with an approved role brief, evaluation criteria and the requisition owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Education and Certification Verification",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Preliminary Reference Checks",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A vetting checklist, credential source register and structured reference notes for the hiring owner."
+      }
+    ],
+    "start": "Bring an approved role brief, evaluation criteria and the requisition owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A vetting checklist, credential source register and structured reference notes for the hiring owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved role brief, evaluation criteria and the requisition owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/candidate-vetting-and-interviews.jpg",
+    "alt": "Looking up a reference before making a decision during Candidate Sourcing and Coordination"
+  },
+  "remote-employee-background-checks": {
+    "existing": false,
+    "title": "Background Verification Coordination for Remote Hires in the Philippines",
+    "group": "records",
+    "deliverable": "A consent and verification tracker with authorized vendor requests, completion dates and restricted contents.",
+    "example": "A third-party check remains pending after an interview. Show the status without disclosing unnecessary personal data and send time-sensitive decisions to the hiring owner.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the authoritative record, access rules and a named reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A consent and verification tracker with authorized vendor requests, completion dates and restricted contents.",
+    "workflow": [
+      {
+        "title": "Candidate Consent and Document Collection",
+        "description": "Start with the authoritative record, access rules and a named reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Verification Request Tracking and Status Reporting",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Employee Records Filing and Verified-Document Storage",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A consent and verification tracker with authorized vendor requests, completion dates and restricted contents."
+      }
+    ],
+    "start": "Bring the authoritative record, access rules and a named reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A consent and verification tracker with authorized vendor requests, completion dates and restricted contents."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authoritative record, access rules and a named reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/remote-employee-background-checks.jpg",
+    "alt": "Preparing the next day’s materials during Vendor and Supplier Coordination"
+  },
+  "remote-employee-visa-processing": {
+    "existing": false,
+    "title": "Remote Employee Visa Application Preparation and Approval Tracking Support",
+    "group": "onboarding",
+    "deliverable": "A document collection and milestone tracker for authorized immigration counsel or the sponsoring employer.",
+    "example": "A submitted passport copy is out of date. Request the replacement through the designated channel and defer any eligibility or filing question to counsel.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the effective date, approved checklist and responsible HR owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A document collection and milestone tracker for authorized immigration counsel or the sponsoring employer.",
+    "workflow": [
+      {
+        "title": "Document Collection and Form Preparation",
+        "description": "Start with the effective date, approved checklist and responsible HR owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Submission Coordination and Status Follow-Up",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Approval Tracking Reports and Record Filing",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A document collection and milestone tracker for authorized immigration counsel or the sponsoring employer."
+      }
+    ],
+    "start": "Bring the effective date, approved checklist and responsible HR owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A document collection and milestone tracker for authorized immigration counsel or the sponsoring employer."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the effective date, approved checklist and responsible HR owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/remote-employee-visa-processing.jpg",
+    "alt": "Receiving the first work item of a shift during Leave Tracking Support"
+  },
+  "monthly-personnel-management-philippines": {
+    "existing": false,
+    "title": "Monthly Personnel Management Services",
+    "group": "onboarding",
+    "deliverable": "A personnel-administration calendar with recurring tasks, worker updates and outstanding manager approvals.",
+    "example": "A team submits a schedule change after the monthly report is frozen. Record it as a subsequent change and ask the owner whether the report needs a revision.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the effective date, approved checklist and responsible HR owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A personnel-administration calendar with recurring tasks, worker updates and outstanding manager approvals.",
+    "workflow": [
+      {
+        "title": "Monthly service scope",
+        "description": "Start with the effective date, approved checklist and responsible HR owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Reporting and employee records",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Pricing by team size",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A personnel-administration calendar with recurring tasks, worker updates and outstanding manager approvals."
+      }
+    ],
+    "start": "Bring the effective date, approved checklist and responsible HR owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A personnel-administration calendar with recurring tasks, worker updates and outstanding manager approvals."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the effective date, approved checklist and responsible HR owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/monthly-personnel-management-philippines.jpg",
+    "alt": "Sorting completed and outstanding work during Schedule Administration"
+  },
+  "foreign-employee-recruitment": {
+    "existing": false,
+    "title": "Foreign Employees Recruitment Services",
+    "group": "hiring",
+    "deliverable": "A requisition and candidate coordination register with a handoff to immigration and the employer where needed.",
+    "example": "A candidate is ready for interview but the hiring team has not confirmed eligible work arrangements. Keep the decision open and route it to the authorized employer.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with an approved role brief, evaluation criteria and the requisition owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A requisition and candidate coordination register with a handoff to immigration and the employer where needed.",
+    "workflow": [
+      {
+        "title": "Eligible roles and source countries",
+        "description": "Start with an approved role brief, evaluation criteria and the requisition owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Sourcing and visa/work-permit coordination",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Placement and onboarding steps",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A requisition and candidate coordination register with a handoff to immigration and the employer where needed."
+      }
+    ],
+    "start": "Bring an approved role brief, evaluation criteria and the requisition owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A requisition and candidate coordination register with a handoff to immigration and the employer where needed."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved role brief, evaluation criteria and the requisition owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/foreign-employee-recruitment.jpg",
+    "alt": "Preparing an item for handoff during Virtual Assistant Candidate Engagement Services"
+  },
+  "candidate-screening-philippines": {
+    "existing": false,
+    "title": "Pre-Employment Candidate Verification and Screening Coordination in the Philippines",
+    "group": "hiring",
+    "deliverable": "A shortlist preparation tracker with screening status, documented criteria and a hiring-manager handoff.",
+    "example": "A completed screening checklist contains an unverified date. Flag the inconsistency and leave the hiring decision to the reviewer.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with an approved role brief, evaluation criteria and the requisition owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A shortlist preparation tracker with screening status, documented criteria and a hiring-manager handoff.",
+    "workflow": [
+      {
+        "title": "Candidate Sourcing and Pre-Screening Coordination",
+        "description": "Start with an approved role brief, evaluation criteria and the requisition owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Verification Documentation and Employment Document Collection",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Screening Summary Reports for Hiring Managers",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A shortlist preparation tracker with screening status, documented criteria and a hiring-manager handoff."
+      }
+    ],
+    "start": "Bring an approved role brief, evaluation criteria and the requisition owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A shortlist preparation tracker with screening status, documented criteria and a hiring-manager handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved role brief, evaluation criteria and the requisition owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/candidate-screening-philippines.jpg",
+    "alt": "A colleague explaining one small detail during Training Coordination"
+  },
+  "outsourced-hr-administrative-support-services-philippines": {
+    "existing": false,
+    "title": "Outsourced HR and Employment Administration Support in the Philippines",
+    "group": "onboarding",
+    "deliverable": "A startup HR administration worklist linking onboarding, personnel records and schedule responsibilities to the named owners.",
+    "example": "A new manager inherits three different people trackers. Agree on an authoritative tracker and record unresolved permissions before moving records.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the effective date, approved checklist and responsible HR owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A startup HR administration worklist linking onboarding, personnel records and schedule responsibilities to the named owners.",
+    "workflow": [
+      {
+        "title": "Employment document administration and file maintenance",
+        "description": "Start with the effective date, approved checklist and responsible HR owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "New hire onboarding coordination and records setup",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Schedule administration and employee records management",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A startup HR administration worklist linking onboarding, personnel records and schedule responsibilities to the named owners."
+      }
+    ],
+    "start": "Bring the effective date, approved checklist and responsible HR owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A startup HR administration worklist linking onboarding, personnel records and schedule responsibilities to the named owners."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the effective date, approved checklist and responsible HR owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-hr-administrative-support-services-philippines.jpg",
+    "alt": "A field note or paper worklist being updated during End-to-End Virtual Assistant Onboarding Coordination"
+  },
+  "outsourced-employee-payroll-dispute-resolution-philippines": {
+    "existing": false,
+    "title": "Payroll Query and Discrepancy Handling Support for Outsourced Employees in the Philippines",
+    "group": "paycycle",
+    "deliverable": "A payroll inquiry log with the pay-period reference, verified source records and next decision owner.",
+    "example": "An employee reports an unexplained deduction. Capture the line label and source register through the restricted process, then ask the payroll owner to determine the response.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the approved pay period, restricted source exports and processing cutoff. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll inquiry log with the pay-period reference, verified source records and next decision owner.",
+    "workflow": [
+      {
+        "title": "Payroll Input Verification Before Cutoff",
+        "description": "Start with the approved pay period, restricted source exports and processing cutoff. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Employee Payroll Query Intake and Routing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Discrepancy Documentation and Correction Follow-Up",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll inquiry log with the pay-period reference, verified source records and next decision owner."
+      }
+    ],
+    "start": "Bring the approved pay period, restricted source exports and processing cutoff. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll inquiry log with the pay-period reference, verified source records and next decision owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the approved pay period, restricted source exports and processing cutoff. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-employee-payroll-dispute-resolution-philippines.jpg",
+    "alt": "Looking up a reference before making a decision during Onboarding Operations Virtual Assistant Support"
+  },
+  "employee-onboarding-offboarding-support-philippines": {
+    "existing": false,
+    "title": "Joiner, Termination and Retirement Administration",
+    "group": "onboarding",
+    "deliverable": "A change-of-status tracker covering joiners, departures and retirement record handoffs.",
+    "example": "The exit date changes while applications are already queued to close. Pause those requests and ask the HR owner to confirm the effective date.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the effective date, approved checklist and responsible HR owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A change-of-status tracker covering joiners, departures and retirement record handoffs.",
+    "workflow": [
+      {
+        "title": "New joiner processing steps",
+        "description": "Start with the effective date, approved checklist and responsible HR owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Termination and retirement handling",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Required documentation and compliance checks",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A change-of-status tracker covering joiners, departures and retirement record handoffs."
+      }
+    ],
+    "start": "Bring the effective date, approved checklist and responsible HR owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A change-of-status tracker covering joiners, departures and retirement record handoffs."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the effective date, approved checklist and responsible HR owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/employee-onboarding-offboarding-support-philippines.jpg",
+    "alt": "Finishing the last open item before leaving during Virtual Assistant Support for Onboarding Documentation"
+  },
+  "outsourced-employee-background-re-verification-philippines": {
+    "existing": false,
+    "title": "Employee Credential Re-Verification Support in the Philippines",
+    "group": "records",
+    "deliverable": "A recurring credential review register with expiry dates, consent status and discrepancies for HR.",
+    "example": "A required certificate renews after the original expiration. Record the gap from issuer evidence and let the authorized employer decide how to handle it.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the authoritative record, access rules and a named reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A recurring credential review register with expiry dates, consent status and discrepancies for HR.",
+    "workflow": [
+      {
+        "title": "Periodic Re-Check Scope (employment, education, reference and ID verification refreshed at set intervals)",
+        "description": "Start with the authoritative record, access rules and a named reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Discrepancy Flagging and Documentation (findings logged against the employee record)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Records Update and Reporting (verification dates and outcomes added to employee files)",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A recurring credential review register with expiry dates, consent status and discrepancies for HR."
+      }
+    ],
+    "start": "Bring the authoritative record, access rules and a named reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A recurring credential review register with expiry dates, consent status and discrepancies for HR."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authoritative record, access rules and a named reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-employee-background-re-verification-philippines.jpg",
+    "alt": "An informal walk-through in the working space during Scheduling and Meeting Coordination"
+  },
+  "outsourced-employee-document-digitization-philippines": {
+    "existing": false,
+    "title": "Outsourced Document Administrators in the Philippines for Employment Records",
+    "group": "records",
+    "deliverable": "A digitization index, naming checklist and exception register for secure paper-to-digital transfer.",
+    "example": "A scanned employee file contains two similarly named pages. Keep the page order, flag the ambiguity and return the record for a quality check before indexing.",
+    "owner": "Your authorized employer and qualified advisers control hiring decisions, eligibility, contractual terms, filings and payroll approval. Access and retention follow your approved procedures.",
+    "intro": "Start with the authoritative record, access rules and a named reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A digitization index, naming checklist and exception register for secure paper-to-digital transfer.",
+    "workflow": [
+      {
+        "title": "Employee file intake and document checklist verification",
+        "description": "Start with the authoritative record, access rules and a named reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Digitization, indexing and naming-convention standardization",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Secure storage, access permissions and retention tracking",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A digitization index, naming checklist and exception register for secure paper-to-digital transfer."
+      }
+    ],
+    "start": "Bring the authoritative record, access rules and a named reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A digitization index, naming checklist and exception register for secure paper-to-digital transfer."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authoritative record, access rules and a named reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-employee-document-digitization-philippines.jpg",
+    "alt": "A field note or paper worklist being updated during KPI Reporting Support"
+  }
+}
