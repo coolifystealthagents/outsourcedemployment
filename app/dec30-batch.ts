@@ -1,4 +1,4 @@
-export const december30BlogBatch = [
+export const december30BlogPosts = [
   {
     "slug": "employment-outsourcing-services",
     "title": "Employment Outsourcing Services",

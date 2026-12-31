@@ -1,5 +1,4 @@
-import { december30BlogBatch } from './dec30-batch';
-
+import { december30BlogPosts } from './dec30-batch';
 export const site = {
   "domain": "OutsourcedEmployment.com",
   "slug": "outsourcedemployment",
@@ -33,7 +32,7 @@ export const services = [
 ] as const;
 
 type BlogPost = { slug: string; title: string; excerpt: string; minutes?: number };
-export const blogPosts: BlogPost[] = [...december30BlogBatch];
+export const blogPosts: BlogPost[] = [...(december30BlogPosts as unknown as HelpdeskBlogPost[]), ];
 export const allBlogPosts = blogPosts;
 export const august20BlogRepairBatch: BlogPost[] = [];
 
